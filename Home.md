@@ -11,7 +11,7 @@ Icon | File name | Additional
 ![image](https://cloud.githubusercontent.com/assets/11244067/21762519/41184be8-d640-11e6-9fc1-999b2f81bfc0.png) | application-x-sharedlib.svg
 ![image](https://cloud.githubusercontent.com/assets/11244067/21762550/6d12df74-d640-11e6-82f0-dff09107b9ef.png) | application-x-subrip.svg
 ![image](https://cloud.githubusercontent.com/assets/11244067/21762613/cbc507c2-d640-11e6-9ae3-1338ae842791.png) | text-x-arduino.svg
-
+![image](https://cloud.githubusercontent.com/assets/11244067/21763279/3c210b80-d644-11e6-936c-6982925a39cb.png) | application-x-gramps-package.svg
 
 Icon | File name | Additional 
 -----| --------- | ----------
