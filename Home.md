@@ -1,14 +1,14 @@
 # Mimetypes
 
-Icon | File name | Additional 
------| --------- | ----------
-![image](https://cloud.githubusercontent.com/assets/11244067/21762224/ad3e2646-d63e-11e6-82a8-518f48b47cd1.png) | application-vnd.geogebra.file.svg
+Icon | File name | Issue 
+-----| --------- | -----
+![image](https://cloud.githubusercontent.com/assets/11244067/21762224/ad3e2646-d63e-11e6-82a8-518f48b47cd1.png) | application-vnd.geogebra.file.svg | [numix-icon-theme#904](https://github.com/numixproject/numix-icon-theme/issues/904)
 ![image](https://cloud.githubusercontent.com/assets/11244067/21762262/dc3a6de2-d63e-11e6-800c-b021c76dc469.png) | application-vnd.tcpdump.pcap.svg
 ![image](https://cloud.githubusercontent.com/assets/11244067/21762279/02bb5ecc-d63f-11e6-8cd3-1e75a9204c8e.png) | application-x-amiga-disk-format.svg
 ![image](https://cloud.githubusercontent.com/assets/11244067/21762388/913686f4-d63f-11e6-8df0-caca42f57804.png) | application-x-gnucash.svg
 ![image](https://cloud.githubusercontent.com/assets/11244067/21762470/eb9fd76c-d63f-11e6-90a9-3ef9394bda37.png) | application-x-mswinurl.svg
 ![image](https://cloud.githubusercontent.com/assets/11244067/21762500/18698d06-d640-11e6-8490-c5420188abc4.png) | application-x-riff.svg
-![image](https://cloud.githubusercontent.com/assets/11244067/21762519/41184be8-d640-11e6-9fc1-999b2f81bfc0.png) | application-x-sharedlib.svg
+![image](https://cloud.githubusercontent.com/assets/11244067/21762519/41184be8-d640-11e6-9fc1-999b2f81bfc0.png) | application-x-sharedlib.svg | [numix-icon-theme#559](https://github.com/numixproject/numix-icon-theme/issues/559)
 ![image](https://cloud.githubusercontent.com/assets/11244067/21762550/6d12df74-d640-11e6-82f0-dff09107b9ef.png) | application-x-subrip.svg
 ![image](https://cloud.githubusercontent.com/assets/11244067/21762613/cbc507c2-d640-11e6-9ae3-1338ae842791.png) | text-x-arduino.svg
 ![image](https://cloud.githubusercontent.com/assets/11244067/21763279/3c210b80-d644-11e6-936c-6982925a39cb.png) | application-x-gramps-package.svg
@@ -23,7 +23,7 @@ Icon | File name | Additional
 # Applications
 Icon | File name | Issue
 -----| --------- | -----
-![image](https://cloud.githubusercontent.com/assets/11244067/21763771/b855ca7c-d646-11e6-9258-68406c264974.png) | steam_icon_217690.svg | https://github.com/numixproject/numix-core/issues/1685
-![image](https://cloud.githubusercontent.com/assets/11244067/21763937/ace853a2-d647-11e6-9162-78f23411c7fb.png) | ForgedAllianceForever.svg | https://github.com/numixproject/numix-core/issues/1038
-![image](https://cloud.githubusercontent.com/assets/11244067/21763984/ef47ec9e-d647-11e6-8284-d138955b8241.png) | SCForgedAlliance.svg | https://github.com/numixproject/numix-core/issues/1038
-![image](https://cloud.githubusercontent.com/assets/11244067/21764095/734c7712-d648-11e6-823a-3798fbc3147b.png) | wifiguard.svg | https://github.com/numixproject/numix-core/issues/1038
+![image](https://cloud.githubusercontent.com/assets/11244067/21763771/b855ca7c-d646-11e6-9258-68406c264974.png) | steam_icon_217690.svg | [numix-core#1685](https://github.com/numixproject/numix-core/issues/1685)
+![image](https://cloud.githubusercontent.com/assets/11244067/21763937/ace853a2-d647-11e6-9162-78f23411c7fb.png) | ForgedAllianceForever.svg | [numix-core#1776](https://github.com/numixproject/numix-core/issues/1776)
+![image](https://cloud.githubusercontent.com/assets/11244067/21763984/ef47ec9e-d647-11e6-8284-d138955b8241.png) | SCForgedAlliance.svg | [numix-core#1776](https://github.com/numixproject/numix-core/issues/1776)
+![image](https://cloud.githubusercontent.com/assets/11244067/21764095/734c7712-d648-11e6-823a-3798fbc3147b.png) | wifiguard.svg | [numix-core#1038](https://github.com/numixproject/numix-core/issues/1038)
