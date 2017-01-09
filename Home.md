@@ -9,7 +9,7 @@ Icon | File name | Issue
 ![image](https://cloud.githubusercontent.com/assets/11244067/21762470/eb9fd76c-d63f-11e6-90a9-3ef9394bda37.png) | application-x-mswinurl.svg | [numix-icon-theme#898](https://github.com/numixproject/numix-icon-theme/issues/898)
 ![image](https://cloud.githubusercontent.com/assets/11244067/21762500/18698d06-d640-11e6-8490-c5420188abc4.png) | application-x-riff.svg | [numix-icon-theme#898](https://github.com/numixproject/numix-icon-theme/issues/898)
 ![image](https://cloud.githubusercontent.com/assets/11244067/21762519/41184be8-d640-11e6-9fc1-999b2f81bfc0.png) | application-x-sharedlib.svg | [numix-icon-theme#559](https://github.com/numixproject/numix-icon-theme/issues/559)
-![image](https://cloud.githubusercontent.com/assets/11244067/21762550/6d12df74-d640-11e6-82f0-dff09107b9ef.png) | application-x-subrip.svg
+![image](https://cloud.githubusercontent.com/assets/11244067/21762550/6d12df74-d640-11e6-82f0-dff09107b9ef.png) | application-x-subrip.svg | [numix-icon-theme#362](https://github.com/numixproject/numix-icon-theme/issues/362)
 ![image](https://cloud.githubusercontent.com/assets/11244067/21762613/cbc507c2-d640-11e6-9ae3-1338ae842791.png) | text-x-arduino.svg | [numix-icon-theme#912](https://github.com/numixproject/numix-icon-theme/issues/912)
 ![image](https://cloud.githubusercontent.com/assets/11244067/21763279/3c210b80-d644-11e6-936c-6982925a39cb.png) | application-x-gramps-package.svg | [numix-icon-theme#319](https://github.com/numixproject/numix-icon-theme/issues/319)
 
