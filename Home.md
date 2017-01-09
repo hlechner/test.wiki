@@ -3,15 +3,15 @@
 Icon | File name | Issue 
 -----| --------- | -----
 ![image](https://cloud.githubusercontent.com/assets/11244067/21762224/ad3e2646-d63e-11e6-82a8-518f48b47cd1.png) | application-vnd.geogebra.file.svg | [numix-icon-theme#904](https://github.com/numixproject/numix-icon-theme/issues/904)
-![image](https://cloud.githubusercontent.com/assets/11244067/21762262/dc3a6de2-d63e-11e6-800c-b021c76dc469.png) | application-vnd.tcpdump.pcap.svg
-![image](https://cloud.githubusercontent.com/assets/11244067/21762279/02bb5ecc-d63f-11e6-8cd3-1e75a9204c8e.png) | application-x-amiga-disk-format.svg
-![image](https://cloud.githubusercontent.com/assets/11244067/21762388/913686f4-d63f-11e6-8df0-caca42f57804.png) | application-x-gnucash.svg
-![image](https://cloud.githubusercontent.com/assets/11244067/21762470/eb9fd76c-d63f-11e6-90a9-3ef9394bda37.png) | application-x-mswinurl.svg
-![image](https://cloud.githubusercontent.com/assets/11244067/21762500/18698d06-d640-11e6-8490-c5420188abc4.png) | application-x-riff.svg
+![image](https://cloud.githubusercontent.com/assets/11244067/21762262/dc3a6de2-d63e-11e6-800c-b021c76dc469.png) | application-vnd.tcpdump.pcap.svg | [numix-icon-theme#379](https://github.com/numixproject/numix-icon-theme/issues/379)
+![image](https://cloud.githubusercontent.com/assets/11244067/21762279/02bb5ecc-d63f-11e6-8cd3-1e75a9204c8e.png) | application-x-amiga-disk-format.svg | [numix-icon-theme#881](https://github.com/numixproject/numix-icon-theme/issues/881)
+![image](https://cloud.githubusercontent.com/assets/11244067/21762388/913686f4-d63f-11e6-8df0-caca42f57804.png) | application-x-gnucash.svg | [numix-icon-theme#860](https://github.com/numixproject/numix-icon-theme/issues/860)
+![image](https://cloud.githubusercontent.com/assets/11244067/21762470/eb9fd76c-d63f-11e6-90a9-3ef9394bda37.png) | application-x-mswinurl.svg | [numix-icon-theme#898](https://github.com/numixproject/numix-icon-theme/issues/898)
+![image](https://cloud.githubusercontent.com/assets/11244067/21762500/18698d06-d640-11e6-8490-c5420188abc4.png) | application-x-riff.svg | [numix-icon-theme#898](https://github.com/numixproject/numix-icon-theme/issues/898)
 ![image](https://cloud.githubusercontent.com/assets/11244067/21762519/41184be8-d640-11e6-9fc1-999b2f81bfc0.png) | application-x-sharedlib.svg | [numix-icon-theme#559](https://github.com/numixproject/numix-icon-theme/issues/559)
 ![image](https://cloud.githubusercontent.com/assets/11244067/21762550/6d12df74-d640-11e6-82f0-dff09107b9ef.png) | application-x-subrip.svg
-![image](https://cloud.githubusercontent.com/assets/11244067/21762613/cbc507c2-d640-11e6-9ae3-1338ae842791.png) | text-x-arduino.svg
-![image](https://cloud.githubusercontent.com/assets/11244067/21763279/3c210b80-d644-11e6-936c-6982925a39cb.png) | application-x-gramps-package.svg
+![image](https://cloud.githubusercontent.com/assets/11244067/21762613/cbc507c2-d640-11e6-9ae3-1338ae842791.png) | text-x-arduino.svg | [numix-icon-theme#912](https://github.com/numixproject/numix-icon-theme/issues/912)
+![image](https://cloud.githubusercontent.com/assets/11244067/21763279/3c210b80-d644-11e6-936c-6982925a39cb.png) | application-x-gramps-package.svg | [numix-icon-theme#319](https://github.com/numixproject/numix-icon-theme/issues/319)
 
 Icon | File name | Additional 
 -----| --------- | ----------
