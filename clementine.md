@@ -1,4 +1,6 @@
-Link: https://github.com/clementine-player/Clementine/tree/e5ab3e786f9adde12cec3cc90cfe8c1cc6b06320/data
+Links: 
+- https://github.com/clementine-player/Clementine/tree/e5ab3e786f9adde12cec3cc90cfe8c1cc6b06320/data
+- https://github.com/clementine-player/Clementine/search?p=6&q=IconLoader&utf8=%E2%9C%93
 
 ---
 
