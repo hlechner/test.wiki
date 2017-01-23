@@ -1,3 +1,5 @@
+Link: https://github.com/clementine-player/Clementine/tree/e5ab3e786f9adde12cec3cc90cfe8c1cc6b06320/data
+
 Preferences > General
 
 ![image](https://cloud.githubusercontent.com/assets/11244067/22206469/8decccb4-e162-11e6-87c8-d98918b79516.png)
