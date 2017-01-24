@@ -15,23 +15,23 @@ Device Proprieties
 --
 ![image](https://cloud.githubusercontent.com/assets/11244067/22248117/446931be-e224-11e6-9002-b24f33bb16bf.png)
 
->- ?
-- ?
-- ?
-- ?
-- ?
-- ?
-- ?
-- ?
-- ?
-- ?
-- ?
-- ?
+>- multimedia-player-ipod-mini-gold
+- multimedia-player-ipod-mini-green
+- multimedia-player-ipod-mini-pink
+- multimedia-player-ipod-mini-silver
+- multimedia-player-ipod-nano-black
+- multimedia-player-ipod-nano-white
+- multimedia-player-ipod-nano-green
+- multimedia-player-ipod-shuffle
+- multimedia-player-ipod-standard-color
+- multimedia-player-ipod-standard-monochrome
+- multimedia-player-ipod-U2-color
+- multimedia-player-ipod-U2-monochrome
 - ipodtouchicon
-- ?
-- ?
-- ?
-- ?
+- phone-google-nexus-one
+- phone-htc-g1-white
+- phone-nokia-n900
+- phone-palm-pre
 
 Preferences > General > Music Library
 --
