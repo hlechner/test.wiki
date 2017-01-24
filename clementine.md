@@ -54,14 +54,14 @@ Tools menu
 --
 ![image](https://cloud.githubusercontent.com/assets/11244067/22206971/6a3ff17c-e164-11e6-8206-606eb78c7f21.png)
 
->- ?
+>- view-media-equalizer
 
 Playlist menu
 --
 ![image](https://cloud.githubusercontent.com/assets/11244067/22207050/c759c14e-e164-11e6-95da-43af744f4f59.png)
 
 >- document-open-folder
-- ?
+- document-open-remote
 
 Extras menu
 --
