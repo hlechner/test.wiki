@@ -5,29 +5,29 @@ Links:
 ---
 
 Preferences > General
-
+--
 ![image](https://cloud.githubusercontent.com/assets/11244067/22206469/8decccb4-e162-11e6-87c8-d98918b79516.png)
 
 >- ?
 - wiimotedev
 
 Preferences > General > Music Library
-
+--
 ![image](https://cloud.githubusercontent.com/assets/11244067/22206700/6e602ee4-e163-11e6-9b8f-c34137eb0606.png)
 
 >- ?
 
 Preferences > User Interface
-
+--
 ![image](https://cloud.githubusercontent.com/assets/11244067/22206487/a953f360-e162-11e6-9d71-de37d9ab0fea.png)
 
 ![image](https://cloud.githubusercontent.com/assets/11244067/22206495/b3362466-e162-11e6-87c4-8a1cf6afc3e7.png)
 
 >- ?
-- ?
+- internet-services
 
 Preferences > Internet Providers
-
+--
 ![image](https://cloud.githubusercontent.com/assets/11244067/22206556/e99a07ac-e162-11e6-9245-e1bc34a3dc01.png)
 
 ![image](https://cloud.githubusercontent.com/assets/11244067/22206567/f855ccf4-e162-11e6-9afb-ce1a67e6c92b.png)
@@ -45,28 +45,34 @@ Preferences > Internet Providers
 - ?
 
 Play toolbar
-
+--
 ![image](https://cloud.githubusercontent.com/assets/11244067/22206777/b189e2e6-e163-11e6-81ad-8dfa9e34bed7.png)
 
 >- ?
 
 Tools menu
-
+--
 ![image](https://cloud.githubusercontent.com/assets/11244067/22206971/6a3ff17c-e164-11e6-8206-606eb78c7f21.png)
 
 >- ?
 
 Playlist menu
-
+--
 ![image](https://cloud.githubusercontent.com/assets/11244067/22207050/c759c14e-e164-11e6-95da-43af744f4f59.png)
 
 >- ?
 - ?
 
 Extras menu
-
+--
 ![image](https://cloud.githubusercontent.com/assets/11244067/22207142/1dcc8958-e165-11e6-86f0-669b8821831d.png)
 
->- ?
+>- hypnotoad
 - ?
-- ?
+- kittens
+
+Help menu
+--
+![image](https://cloud.githubusercontent.com/assets/11244067/22246981/ad686d0c-e21e-11e6-8640-5e692b94f94c.png)
+
+>- qtlogo
