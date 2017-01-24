@@ -8,7 +8,7 @@ Preferences > General
 --
 ![image](https://cloud.githubusercontent.com/assets/11244067/22206469/8decccb4-e162-11e6-87c8-d98918b79516.png)
 
->- ?
+>- ipodtouchicon
 - wiimotedev
 
 Preferences > General > Music Library
