@@ -11,6 +11,28 @@ Preferences > General
 >- ipodtouchicon
 - wiimotedev
 
+Device Proprieties
+--
+![image](https://cloud.githubusercontent.com/assets/11244067/22248117/446931be-e224-11e6-9002-b24f33bb16bf.png)
+
+>- ?
+- ?
+- ?
+- ?
+- ?
+- ?
+- ?
+- ?
+- ?
+- ?
+- ?
+- ?
+- ipodtouchicon
+- ?
+- ?
+- ?
+- ?
+
 Preferences > General > Music Library
 --
 ![image](https://cloud.githubusercontent.com/assets/11244067/22206700/6e602ee4-e163-11e6-9b8f-c34137eb0606.png)
