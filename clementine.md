@@ -15,7 +15,7 @@ Preferences > General > Music Library
 --
 ![image](https://cloud.githubusercontent.com/assets/11244067/22206700/6e602ee4-e163-11e6-9b8f-c34137eb0606.png)
 
->- ?
+>- document-open-folder
 
 Preferences > User Interface
 --
@@ -60,7 +60,7 @@ Playlist menu
 --
 ![image](https://cloud.githubusercontent.com/assets/11244067/22207050/c759c14e-e164-11e6-95da-43af744f4f59.png)
 
->- ?
+>- document-open-folder
 - ?
 
 Extras menu
@@ -68,7 +68,7 @@ Extras menu
 ![image](https://cloud.githubusercontent.com/assets/11244067/22207142/1dcc8958-e165-11e6-86f0-669b8821831d.png)
 
 >- hypnotoad
-- ?
+- enterprise
 - kittens
 
 Help menu
