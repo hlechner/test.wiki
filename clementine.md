@@ -23,7 +23,7 @@ Preferences > User Interface
 
 ![image](https://cloud.githubusercontent.com/assets/11244067/22206495/b3362466-e162-11e6-87c4-8a1cf6afc3e7.png)
 
->- ?
+>- view-media-visualization
 - internet-services
 
 Preferences > Internet Providers
