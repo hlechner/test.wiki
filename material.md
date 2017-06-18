@@ -2,6 +2,7 @@ References:
 - https://colorlib.com/wp/html-admin-templates/
 
 ---
+---
 
 - Change the progress bar to a small line (probably on bottom of the page or below the headbar):
   - **Google+** uses it, when you click on a post
@@ -9,15 +10,22 @@ References:
 
 ![image](https://user-images.githubusercontent.com/11244067/27264967-da658a3c-5461-11e7-851f-9581d23dcd25.png)
 
+---
+
 - HeadBar:
   - [materialize](https://themeforest.net/item/materialize-material-design-admin-template/11446068)
+    - ![image](https://user-images.githubusercontent.com/11244067/27265014-ef347030-5462-11e7-8e8f-f1442683ea4e.png)
+  - https://dribbble.com/
+    - ![image](https://user-images.githubusercontent.com/11244067/27265195-80d2c9ca-5467-11e7-840b-ede7d19a9e56.png)
 
-![image](https://user-images.githubusercontent.com/11244067/27265014-ef347030-5462-11e7-8e8f-f1442683ea4e.png)
+---
 
 - SideBar:
   - [material](https://themeforest.net/item/material-admin-bootstrap-admin-html5-app/10646222)
 
 ![image](https://user-images.githubusercontent.com/11244067/27265039-0daf9be2-5464-11e7-9054-09141c43654a.png)
+
+---
 
 - Re-style the Video thumbs:
   - https://dribbble.com/
