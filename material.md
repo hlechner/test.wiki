@@ -18,3 +18,8 @@ References:
   - [material](https://themeforest.net/item/material-admin-bootstrap-admin-html5-app/10646222)
 
 ![image](https://user-images.githubusercontent.com/11244067/27265039-0daf9be2-5464-11e7-9054-09141c43654a.png)
+
+- Re-style the Video thumbs:
+  - https://dribbble.com/
+
+![image](https://user-images.githubusercontent.com/11244067/27265134-5f79eed0-5466-11e7-912f-cd7e6ce7bf40.png)
