@@ -14,7 +14,10 @@ References:
 
 Youtube code:
 ```html
-<div id="progress" class="" style="transition-duration: 300ms; width: 70%;"><dt></dt><dd></dd></div>
+<div id="progress" class="" style="transition-duration: 300ms; width: 70%;">
+    <dt></dt>
+    <dd></dd>
+</div>
 ```
 ```css
 #progress{
