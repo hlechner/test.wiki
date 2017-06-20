@@ -10,6 +10,7 @@ References:
   - **Youtube** has this feature too
 
 ![image](https://user-images.githubusercontent.com/11244067/27264967-da658a3c-5461-11e7-851f-9581d23dcd25.png)
+![image](https://user-images.githubusercontent.com/11244067/27323365-b0bfdac2-5577-11e7-8ebe-7e43076a14c3.png)
 
 Youtube code:
 ```html
@@ -17,17 +18,17 @@ Youtube code:
 ```
 ```css
 #progress{
-  position: fixed;
-  z-index: 2147483647;
-  top: 0;
-  left: -6px;
-  width: 0%;
-  height: 2px;
-  background: #b91f1f;
-  border-radius: 1px;
-  transition: width 500ms ease-out,opacity 500ms linear;
-  transform: translateZ(0);
-  will-change: width,opacity;
+    position: fixed;
+    z-index: 2147483647;
+    top: 0;
+    left: -6px;
+    width: 0%;
+    height: 2px;
+    background: #b91f1f;
+    border-radius: 1px;
+    transition: width 500ms ease-out,opacity 500ms linear;
+    transform: translateZ(0);
+    will-change: width,opacity;
 }
 ```
 
