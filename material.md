@@ -7,8 +7,29 @@ References:
 - Change the progress bar to a small line (probably on bottom of the page or below the headbar):
   - **Google+** uses it, when you click on a post
   - **Github** has a similar feature too
+  - **Youtube** has this feature too
 
 ![image](https://user-images.githubusercontent.com/11244067/27264967-da658a3c-5461-11e7-851f-9581d23dcd25.png)
+
+Youtube code:
+```html
+<div id="progress" class="" style="transition-duration: 300ms; width: 70%;"><dt></dt><dd></dd></div>
+```
+```css
+#progress{
+  position: fixed;
+  z-index: 2147483647;
+  top: 0;
+  left: -6px;
+  width: 0%;
+  height: 2px;
+  background: #b91f1f;
+  border-radius: 1px;
+  transition: width 500ms ease-out,opacity 500ms linear;
+  transform: translateZ(0);
+  will-change: width,opacity;
+}
+```
 
 ---
 
